@@ -1,10 +1,10 @@
 # <img src="images/lava-logo.svg" width="40" valign="middle"/> LAVA: Local AI Voice Assistant
-> **Hands-free, 15 languages, ideal for students.**
+> **Hands-free, 39 languages, ideal for students, seniors, job seekers.**
 
 [![Chrome Web Store](https://shields.io)](https://chromewebstore.google.com/detail/lava-local-ai-voice-assis/ldddhgaipfjeanombjgdofccfnpfkien)
 
 
-LAVA- Local AI voice assistant. Talk to AI Locally - 100% on-device, no backend servers, works Offline, no Signup, maximum privacy, hands free mode, 100% Free & Unlimited, No API cost.
+LAVA: Your private Local Ai Voice Assistant, works offline without internet, hands-free mode say "Hey-LAVA" to talk to it just like Alexa. No tokens, no API, no cloud backend, no Signup, multilingual supports 39 languages, free and unlimited use.
 
 LAVA turns Google Chrome into a free AI companion with text and voice response that understand your spoken language and speaks answers instantly in multiple languages and works Offline without internet. Because it runs entirely on your own computer using Chrome’s built-in Gemini Nano AI, you get unlimited free usage without risking your privacy. Your data is never sent to any backend AI server for processing. It's Ultra lightweight on your CPU and Battery.
 

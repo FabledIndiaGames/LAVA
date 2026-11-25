@@ -1,7 +1,7 @@
 # <img src="images/lava-logo.svg" width="40" valign="middle"/> LAVA: Local AI Voice Assistant
 > **Hands-free, 39 languages, ideal for students, seniors, job seekers.**
 
-[![Chrome Web Store](https://shields.io)](https://chromewebstore.google.com/detail/lava-local-ai-voice-assis/ldddhgaipfjeanombjgdofccfnpfkien)
+[![Chrome Web Store](https://shields.io)](https://lava.fabledindia.com)
 
 
 LAVA: Your private Local Ai Voice Assistant, works offline without internet, hands-free mode say "Hey-LAVA" to talk to it just like Alexa. No tokens, no API, no cloud backend, no Signup, multilingual supports 39 languages, free and unlimited use.
@@ -83,7 +83,7 @@ LAVA can be set to **Hands-Free Mode**. This allows you to:
 | **Application** | 🚀 Fully free solid local features that you will actually use | ⏳ 1000s of bells and whistle when you only need one, and you are forced to pay for it |
 
 ### 📦 Installation
-1. Visit the **[Chrome Web Store](https://chromewebstore.google.com/detail/lava-local-ai-voice-assis/ldddhgaipfjeanombjgdofccfnpfkien)**.
+1. Visit the **[Chrome Web Store](https://lava.fabledindia.com)**.
 2. Click **"Add Extension to Chrome"**.
 3. Start talking to your local, private AI instantly, free and unlimited.
 

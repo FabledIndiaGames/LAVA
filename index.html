@@ -68,7 +68,7 @@
 
 <header class="site-header"><div class="wrap">
   <a class="brand" href="#top" aria-label="LAVA home"><img class="brand-mark" src="src/images/lava-logo.svg" alt="LAVA logo" width="36" height="36"><span>LAVA</span></a>
-  <nav class="nav-links" aria-label="Sections"><a href="#features">Features</a><a href="#compare">Compare</a><a href="#how">Setup</a><a href="#faq">FAQ</a><a href="#sprint-survey">Sprint Survey</a><a href="src/press.html">Press kit</a><a href="#search" onclick="event.preventDefault(); document.getElementById('lava-search-modal').open();">Search</a></nav>
+  <nav class="nav-links" aria-label="Sections"><a href="#features">Features</a><a href="#compare">Compare</a><a href="#how">Setup</a><a href="#faq">FAQ</a><a href="#sprint-survey">Sprint Survey</a><a href="src/press.html">Press kit</a><a href="#chat" onclick="event.preventDefault(); document.querySelector('chat-bubble-snippet')?.toggleChat();">Ask AI</a></nav>
   <a class="btn btn-primary btn-sm header-cta" href="https://chromewebstore.google.com/detail/lava-local-ai-voice-assis/ldddhgaipfjeanombjgdofccfnpfkien" target="_blank" rel="noopener">Add to Chrome — Free</a>
 </div></header>
 
@@ -373,23 +373,12 @@
 
 
 <script type="module" src="https://3ce9557b-df39-4d1c-804e-e6b4df93710a.search.ai.cloudflare.com/assets/v0.0.40/search-snippet.es.js"></script>
-<dialog id="lava-chat-overlay" style="width:min(720px, 94vw); height:min(600px, 82vh); border:none; border-radius:16px; padding:0; margin:auto; box-shadow:0 20px 50px rgba(0,0,0,0.35);">
-  <chat-page-snippet
-    style="height:100%; width:100%;"
-    api-url="https://3ce9557b-df39-4d1c-804e-e6b4df93710a.search.ai.cloudflare.com"
-    placeholder="Ask about LAVA, LAVA Sprint, or the Workshop...">
-  </chat-page-snippet>
-</dialog>
-<script>
-  const chatDlg = document.getElementById('lava-chat-overlay');
-  chatDlg?.addEventListener('click', (e) => { if (e.target === chatDlg) chatDlg.close(); });
-  document.addEventListener('keydown', (e) => {
-    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
-      e.preventDefault();
-      chatDlg.open ? chatDlg.close() : chatDlg.showModal();
-    }
-  });
-</script>
+<chat-bubble-snippet
+  api-url="https://3ce9557b-df39-4d1c-804e-e6b4df93710a.search.ai.cloudflare.com"
+  placeholder="Ask about LAVA chrome extension, LAVA Sprint Private AI job-readiness platform for employment agencies, or a in- Workshop..."
+  style="--search-snippet-primary-color: #d94e28;">
+</chat-bubble-snippet>
+
   
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"LAVA - Local AI Voice Assistant","alternateName":"LAVA Local AI Voice Assistant","applicationCategory":"BrowserApplication","applicationSubCategory":"AI Voice Assistant, Offline AI, Productivity","operatingSystem":"ChromeOS, Windows, macOS, Linux","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","ratingCount":"2"},"url":"https://chromewebstore.google.com/detail/lava-local-ai-voice-assis/ldddhgaipfjeanombjgdofccfnpfkien","downloadUrl":"https://chromewebstore.google.com/detail/lava-local-ai-voice-assis/ldddhgaipfjeanombjgdofccfnpfkien","softwareVersion":"1.3.1","dateModified":"2026-11-09","description":"Privacy-focused local AI voice assistant for Chrome. Runs on-device with Gemini Nano, works offline, hands-free Hey-LAVA mode, 15 languages, study and writing playbooks. No signup, free and unlimited, no API keys.","featureList":"Hey-LAVA wake word, offline on-device AI, 15 languages voice translation, study playbooks and quizzes, writing help, talk to any page or PDF, save to PDF","publisher":{"@type":"Organization","name":"FIG","url":"https://fabledindia.com/"}}
